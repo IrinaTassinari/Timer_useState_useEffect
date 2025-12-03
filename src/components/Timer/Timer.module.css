@@ -1,0 +1,38 @@
+.timer_container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.timer_wrapper_container{
+    width: 40%;
+    flex-direction: column;
+    border: 1px solid #ff69b4 ;
+    border-radius: 8px;
+    gap: 44px;
+    padding: 20px;
+   display: flex;
+   align-items: center;
+}
+.timer_current_time{
+    font-size: 60px;
+    font-weight: bold;
+}
+.timer_btns{
+    display: flex;
+    justify-content: space-evenly;
+}
+.timer_btn {
+     background-color: #ffc0cb;
+     color: #ffffff;
+     padding: 10px 20px;
+     border: 2px solid #ff69b4;
+     border-radius: 5px;
+     font-size: 16px;
+     cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+.timer_btn:hover {
+    background-color: #ff69b4;
+    color: #ffffff;
+}
